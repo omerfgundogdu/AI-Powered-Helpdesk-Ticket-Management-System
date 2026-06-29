@@ -1,0 +1,30 @@
+# Build outputs
+**/bin/
+**/obj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / JetBrains
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+src/backend/HelpDesk.API/wwwroot/uploads/ticket-messages/*
+!src/backend/HelpDesk.API/wwwroot/uploads/ticket-messages/.gitkeep
+src/backend/HelpDesk.Core/Class1.cs
+src/frontend/.vite/deps/package.json
+src/frontend/.vite/deps/_metadata.json
+/src/frontend/.vite
+src/backend/HelpDesk.API/wwwroot/uploads/**
